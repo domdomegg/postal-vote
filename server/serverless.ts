@@ -48,7 +48,7 @@ const serverlessConfiguration: AWS = {
         name: 'aws',
         stage: env.STAGE,
         // @ts-expect-error: serverless types are outdated, see https://github.com/serverless/typescript/issues/90
-        runtime: 'nodejs24.x',
+        runtime: 'nodejs26.x',
         region: 'eu-west-1',
         apiGateway: {
             minimumCompressionSize: 1024,
